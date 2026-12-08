@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-realuptime",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "n8n nodes for RealUptime Monitoring: create and read uptime monitors, list incidents, start a workflow when a monitor goes down, and check whether a service is down.",
   "keywords": [
     "n8n-community-node-package",
