@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/compare/v0.2.0...v0.2.1) (2026-12-08)
+
+
+### Continuous Integration
+
+* the first release is 0.2.1 (REA-1885) ([#5](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/issues/5)) ([e3cdbd7](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/commit/e3cdbd70b63eda296d6edd8595b4e1d7b90c44b6))
+
 ## 0.2.0 (2026-11-13)
 
 - Published from GitHub Actions with an npm provenance statement.
