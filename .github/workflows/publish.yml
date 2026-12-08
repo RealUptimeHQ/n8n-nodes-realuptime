@@ -2,9 +2,10 @@
 # tag (for example v0.2.1) is pushed. n8n requires verified community nodes
 # to be published this way.
 #
-# npm authenticates with the NPM_TOKEN repository secret (the company npm
-# token from the vault). The provenance statement comes from GitHub's OIDC
-# token (id-token: write), independent of how npm authenticates.
+# npm authenticates by trusted publishing: the package's Trusted Publisher
+# on npmjs.com names this repository and this workflow, and npm exchanges
+# GitHub's OIDC token (id-token: write) for a one-time publish token. No npm
+# token is stored. The same OIDC token signs the provenance statement.
 #
 # To release: release-please (release-please-config.json) opens a release
 # pull request from the Conventional Commit titles merged since the last
@@ -29,12 +30,9 @@ jobs:
       - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
 
       # The organisation's Actions allowlist has no actions/setup-node, so
-      # the runner's own Node is used and npm reads the token from the
-      # environment, which is what setup-node's registry-url wrote.
-      - name: npm registry auth
-        run: |
-          node --version && npm --version
-          echo '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' > "$HOME/.npmrc"
+      # the runner's own Node is used; trusted publishing needs npm 11.5.1+.
+      - name: Node and npm versions
+        run: node --version && npm --version
 
       - name: Tag matches package version
         run: test "$(node -p "require('./package.json').version")" = "${GITHUB_REF_NAME#v}"
@@ -49,5 +47,3 @@ jobs:
       # npm publish with provenance.
       - name: Lint, build and publish with provenance
         run: npm run release
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
