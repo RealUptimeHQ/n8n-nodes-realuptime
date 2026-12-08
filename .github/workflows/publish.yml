@@ -1,20 +1,22 @@
 # Publishes the package to npm with a provenance statement when a version
-# tag (for example 0.2.0) is pushed. n8n requires verified community nodes
+# tag (for example v0.2.1) is pushed. n8n requires verified community nodes
 # to be published this way.
 #
 # npm authenticates with the NPM_TOKEN repository secret (the company npm
 # token from the vault). The provenance statement comes from GitHub's OIDC
 # token (id-token: write), independent of how npm authenticates.
 #
-# To release: bump "version" in package.json and CHANGELOG.md in a pull
-# request, merge it, then push a tag equal to the version from main.
+# To release: release-please (release-please-config.json) opens a release
+# pull request from the Conventional Commit titles merged since the last
+# release; merging it and running release-please github-release tags vX.Y.Z,
+# which starts this workflow. The tag 0.2.0 predates the v prefix.
 
 name: Publish
 
 on:
   push:
     tags:
-      - '*.*.*'
+      - 'v*.*.*'
 
 jobs:
   publish:
@@ -34,7 +36,7 @@ jobs:
           cache: 'npm'
 
       - name: Tag matches package version
-        run: test "$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
+        run: test "$(node -p "require('./package.json').version")" = "${GITHUB_REF_NAME#v}"
 
       - name: Install dependencies
         run: npm ci

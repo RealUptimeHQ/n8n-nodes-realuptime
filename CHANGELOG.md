@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 (unreleased)
+## 0.2.0 (2026-11-13)
 
 - Published from GitHub Actions with an npm provenance statement.
 - The interface says monitor: the Monitor resource and the Monitor Down
