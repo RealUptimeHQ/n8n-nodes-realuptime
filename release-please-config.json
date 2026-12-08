@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/v17.11.2/schemas/config.json",
+  "bootstrap-sha": "19f443e4f36fbc741b11dc47a908149564480dd1",
+  "bump-minor-pre-major": true,
+  "include-component-in-tag": false,
+  "packages": {
+    ".": {
+      "release-type": "node",
+      "package-name": "n8n-nodes-realuptime",
+      "changelog-path": "CHANGELOG.md",
+      "release-as": "0.2.1"
+    }
+  }
+}
