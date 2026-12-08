@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/compare/v0.2.1...v0.2.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** publish without actions/setup-node, which the Actions allowlist refuses (REA-1885) ([#12](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/issues/12)) ([502f74a](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/commit/502f74a7d38211602b2d48f902d9a16bd1a1544c))
+
 ## [0.2.1](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/compare/v0.2.0...v0.2.1) (2026-12-08)
 
 
