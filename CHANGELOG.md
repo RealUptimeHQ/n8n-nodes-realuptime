@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/compare/v0.2.2...v0.2.3) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** publish to npm by trusted publishing, no stored token (REA-1885) ([#14](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/issues/14)) ([7f9cc71](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/commit/7f9cc71b8c8d8e097c97a53b1d731d4739fc716b))
+
 ## [0.2.2](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/compare/v0.2.1...v0.2.2) (2026-12-08)
 
 
