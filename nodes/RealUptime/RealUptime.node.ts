@@ -29,7 +29,10 @@ export class RealUptime implements INodeType {
 		credentials: [
 			{
 				name: 'realUptimeApi',
-				required: true,
+				// n8n refuses to run any operation of a node whose credential is required
+				// and not attached, even an operation the credential is hidden for. The
+				// outage lookup needs no key, so the API answers a missing key instead.
+				required: false,
 				displayOptions: { show: { resource: ['check', 'incident'] } },
 			},
 		],
