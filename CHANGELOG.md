@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/compare/v0.2.3...v0.2.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* **outage:** the outage lookup runs without an API key (REA-1287) ([#17](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/issues/17)) ([cf1c83b](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/commit/cf1c83bb745be6d5985614a39e594ec0df2ba4ae))
+
 ## [0.2.3](https://github.com/RealUptimeHQ/n8n-nodes-realuptime/compare/v0.2.2...v0.2.3) (2026-12-08)
 
 
